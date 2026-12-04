@@ -266,6 +266,7 @@ async function main() {
           // Poster-only hero in static HTML — client JS attaches the video after paint.
           .replace(/(<video\b[^>]*?)\s+src="[^"]*"/gi, '$1')
           .replace(/\/videos\/hero-scroll\.mp4/g, '/videos/hero-scroll-mobile.mp4')
+          .replace(/\/videos\/hero\.mp4/g, '/videos/hero-mobile.mp4')
           .replace(/\/Sure%20Fix%20Hero%20Video\/hero_scroll_final\.mp4/g, '/videos/hero-scroll-mobile.mp4')
           .replace(/\/Sure Fix Hero Video\/hero_scroll_final\.mp4/g, '/videos/hero-scroll-mobile.mp4')
           // Drop modulepreloads for overlays / page chunks that should stay deferred.
