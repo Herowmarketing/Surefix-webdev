@@ -1,7 +1,7 @@
 /*
  * HOME PAGE — Sure-Fix Remodeling
- * Design: High-converting, minimal scrolling, cinematic scroll-scrubbed hero, real business info
- * Sections: CinematicHero → Social Proof Bar → Services Grid → Why Us → Reviews → CTA Banner
+ * Design: High-converting, minimal scrolling, full-screen video hero, real business info
+ * Sections: VideoHero → Social Proof Bar → Services Grid → Why Us → Reviews → CTA Banner
  */
 import { motion } from 'framer-motion';
 import { Link } from 'wouter';
@@ -12,7 +12,7 @@ import { INTERIOR_DESIGN_HOME_IMAGE } from '@/lib/site-images';
 import ShowroomHomeVideo from '@/components/ShowroomHomeVideo';
 import KitchenPromotionSection from '@/components/KitchenPromotionSection';
 import PhoneLink from '@/components/PhoneLink';
-import CinematicHero from './CinematicHero';
+import VideoHero from './VideoHero';
 import { useSeo, breadcrumbList, faqSchema } from '@/lib/seo';
 import { PAGE_SEO } from '@/lib/seo-config';
 
@@ -60,8 +60,8 @@ export default function Home() {
   });
   return (
     <div className="bg-white">
-      {/* ─── HERO: Cinematic scroll-scrubbed video ─── */}
-      <CinematicHero />
+      {/* ─── HERO: Full-screen background video ─── */}
+      <VideoHero />
 
       {/* ─── SOCIAL PROOF BAR ─── */}
       <section className="border-y border-slate-200 py-5 min-[400px]:py-6" style={{ background: 'rgba(57,70,150,0.05)' }}>
